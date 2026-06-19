@@ -1,0 +1,15 @@
+venv/
+.venv/
+
+**pycache**/
+*.pyc
+
+.env
+
+.ipynb_checkpoints/
+
+.vscode/
+
+node_modules/
+
+*.log

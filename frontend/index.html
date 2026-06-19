@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Agent</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="background-blur"></div>
+
+    <div class="app-container">
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+            <div class="logo">
+                🤖 AI Agent
+            </div>
+
+            <button class="new-chat-btn">
+                + New Chat
+            </button>
+
+            <div class="history-section">
+
+                <p class="history-title">
+                    Today
+                </p>
+
+                <div class="history-item">
+                    how is ram charan
+                </div>
+
+                <div class="history-item">
+                    weather in hyderabad
+                </div>
+
+                <div class="history-item">
+                    12+4
+                </div>
+
+                <div class="history-item">
+                    who is nikola tesla
+                </div>
+
+                <p class="history-title">
+                    Yesterday
+                </p>
+
+                <div class="history-item">
+                    explain python
+                </div>
+
+                <div class="history-item">
+                    capital of japan
+                </div>
+
+            </div>
+
+            <div class="sidebar-footer">
+
+                <button class="footer-btn">
+                    ⚙ Settings
+                </button>
+
+            </div>
+
+        </aside>
+
+        <!-- Main Area -->
+
+        <main class="main-content">
+
+            <!-- Dynamic Agent Cards -->
+
+            <div id="chat-container"></div>
+
+            <!-- Bottom Input -->
+
+            <div class="input-area glass">
+
+                <input
+                    type="text"
+                    id="message-input"
+                    placeholder="Message AI Agent..."
+                >
+
+                <div class="input-actions">
+
+                    <button class="icon-btn">
+                        📎
+                    </button>
+
+                    <button class="icon-btn">
+                        🎤
+                    </button>
+
+                    <button
+                        class="send-btn"
+                        onclick="sendMessage()"
+                    >
+                        ➤
+                    </button>
+
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>

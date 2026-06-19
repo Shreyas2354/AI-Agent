@@ -1,0 +1,467 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #1e1b4b,
+        #312e81
+    );
+    min-height: 100vh;
+    overflow: hidden;
+    color: white;
+}
+
+.background-blur {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background:
+        radial-gradient(
+            circle at top left,
+            rgba(139, 92, 246, 0.4),
+            transparent 40%
+        ),
+        radial-gradient(
+            circle at bottom right,
+            rgba(59, 130, 246, 0.4),
+            transparent 40%
+        );
+    z-index: -1;
+}
+
+.app-container {
+    display: flex;
+    height: 100vh;
+    padding: 20px;
+    gap: 20px;
+}
+
+/* =========================
+   GLASS EFFECT
+========================= */
+
+.glass {
+    background: rgba(255, 255, 255, 0.08);
+
+    backdrop-filter: blur(20px);
+
+    -webkit-backdrop-filter: blur(20px);
+
+    border: 1px solid rgba(
+        255,
+        255,
+        255,
+        0.15
+    );
+
+    box-shadow:
+        0 8px 32px rgba(
+            0,
+            0,
+            0,
+            0.25
+        );
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.sidebar {
+    width: 280px;
+
+    padding: 25px;
+
+    border-radius: 25px;
+
+    background: rgba(
+        255,
+        255,
+        255,
+        0.07
+    );
+
+    backdrop-filter: blur(25px);
+
+    display: flex;
+    flex-direction: column;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+
+    margin-bottom: 25px;
+}
+
+.new-chat-btn {
+    padding: 14px;
+
+    border: none;
+
+    border-radius: 15px;
+
+    cursor: pointer;
+
+    background: linear-gradient(
+        135deg,
+        #8b5cf6,
+        #6366f1
+    );
+
+    color: white;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.new-chat-btn:hover {
+    transform: translateY(-2px);
+
+    box-shadow: 0 10px 25px rgba(
+        139,
+        92,
+        246,
+        0.4
+    );
+}
+
+.history-section {
+    flex: 1;
+
+    margin-top: 30px;
+
+    overflow-y: auto;
+}
+
+.history-title {
+    color: #cbd5e1;
+
+    margin-bottom: 12px;
+
+    margin-top: 20px;
+
+    font-size: 14px;
+}
+
+.history-item {
+    padding: 12px;
+
+    border-radius: 12px;
+
+    margin-bottom: 10px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.history-item:hover {
+    background: rgba(
+        255,
+        255,
+        255,
+        0.08
+    );
+}
+
+.sidebar-footer {
+    margin-top: 20px;
+}
+
+.footer-btn {
+    width: 100%;
+
+    padding: 12px;
+
+    border-radius: 12px;
+
+    border: none;
+
+    cursor: pointer;
+
+    background: rgba(
+        255,
+        255,
+        255,
+        0.08
+    );
+
+    color: white;
+}
+
+/* =========================
+   MAIN AREA
+========================= */
+
+.main-content {
+    flex: 1;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 20px;
+}
+
+/* =========================
+   TOP QUERY BAR
+========================= */
+
+.query-bar {
+    padding: 18px;
+
+    border-radius: 22px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+}
+
+.query-bar input {
+    flex: 1;
+
+    background: transparent;
+
+    border: none;
+
+    outline: none;
+
+    color: white;
+
+    font-size: 16px;
+}
+
+.query-bar button {
+    width: 45px;
+
+    height: 45px;
+
+    border-radius: 50%;
+
+    border: none;
+
+    cursor: pointer;
+
+    background: #8b5cf6;
+
+    color: white;
+
+    font-size: 18px;
+}
+
+/* =========================
+   CHAT AREA
+========================= */
+
+#chat-container {
+    flex: 1;
+
+    overflow-y: auto;
+
+    padding-right: 10px;
+}
+
+.agent-card {
+    padding: 20px;
+
+    border-radius: 20px;
+
+    margin-bottom: 18px;
+
+    transition: 0.3s;
+}
+
+.agent-card:hover {
+    transform: translateY(-3px);
+}
+
+.card-title {
+    font-weight: 700;
+
+    margin-bottom: 12px;
+
+    font-size: 16px;
+}
+
+.card-content {
+    line-height: 1.6;
+
+    color: #f1f5f9;
+}
+
+/* PLAN */
+
+.plan {
+    border-left: 5px solid #ec4899;
+}
+
+/* TOOL */
+
+.tool {
+    border-left: 5px solid #3b82f6;
+}
+
+/* OBSERVE */
+
+.observe {
+    border-left: 5px solid #22c55e;
+}
+
+/* ANSWER */
+
+.answer {
+    border-left: 5px solid #8b5cf6;
+}
+
+/* =========================
+   INPUT AREA
+========================= */
+
+.input-area {
+    padding: 15px;
+
+    border-radius: 25px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 15px;
+}
+
+.input-area input {
+    flex: 1;
+
+    background: transparent;
+
+    border: none;
+
+    outline: none;
+
+    color: white;
+
+    font-size: 16px;
+}
+
+.input-actions {
+    display: flex;
+
+    gap: 10px;
+}
+
+.icon-btn,
+.send-btn {
+    width: 45px;
+
+    height: 45px;
+
+    border-radius: 50%;
+
+    border: none;
+
+    cursor: pointer;
+
+    color: white;
+
+    font-size: 18px;
+}
+
+.icon-btn {
+    background: rgba(
+        255,
+        255,
+        255,
+        0.1
+    );
+}
+
+.send-btn {
+    background: linear-gradient(
+        135deg,
+        #8b5cf6,
+        #6366f1
+    );
+}
+
+/* =========================
+   SCROLLBAR
+========================= */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(
+        255,
+        255,
+        255,
+        0.2
+    );
+
+    border-radius: 10px;
+}
+
+.user-message {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 20px;
+}
+
+.user-bubble {
+
+    max-width: 70%;
+
+    background: linear-gradient(
+        135deg,
+        #8b5cf6,
+        #6366f1
+    );
+
+    color: white;
+
+    padding: 14px 18px;
+
+    border-radius: 18px;
+
+    font-size: 15px;
+
+    box-shadow:
+        0 4px 15px rgba(
+            99,
+            102,
+            241,
+            0.3
+        );
+}
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width: 900px) {
+
+    .sidebar {
+        display: none;
+    }
+
+    .app-container {
+        padding: 10px;
+    }
+
+    .query-bar,
+    .input-area {
+        border-radius: 18px;
+    }
+}
